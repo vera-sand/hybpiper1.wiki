@@ -1,0 +1,1 @@
+Esta es una serie de pasos básicos antes de comenzar a editar tus secuencias de Ilumina.
